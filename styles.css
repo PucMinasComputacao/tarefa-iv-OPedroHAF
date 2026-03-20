@@ -1,0 +1,55 @@
+html{
+    font-size: 62.5%;
+    font-family: helvetica, arial, sans-serif;
+}
+body{
+    padding: 0;
+    margin: 0;
+}
+.top-nav{
+    background-color: rgba(15, 171, 77);
+    display: flex;
+    justify-content: space-between;
+    align-items: center ;
+    height: 5em;
+}
+.logo-title{
+    margin: 0;
+    font-size: 3em;
+    padding-left: .5em;
+}
+.search-bar{
+    width: 50%;
+}
+.top-nav-btn-list{ /* ul */
+    list-style-type: none;
+    display: flex;
+    justify-content: space-evenly;
+    width: 15%;
+    gap: 2em;
+    text-align: center;
+    padding: 0 3em 0 0;
+}
+.top-nav-btn { /* li */
+    width: 20%;
+    text-align: center;
+    width: fit-content;
+}
+.top-nav-btn a{
+    padding: 1.2em;
+    font-size: 1.2em;
+    border-radius: 10%;
+    display: block;
+}
+.top-nav-btn .btn-style:hover{
+    background-color: rgba(12, 122, 56, .3) ;
+    color: rgb(2, 29, 48, .5);
+}
+.btn-style{
+    text-decoration: none;
+    background-color: rgba(12, 122, 56, .8) ;
+    color: rgb(2, 29, 48);
+    font-weight: bold;
+    outline: 1px solid black;
+    letter-spacing: 1px;
+}
