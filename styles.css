@@ -12,6 +12,7 @@ body{
     justify-content: space-between;
     align-items: center ;
     height: 5em;
+    height: 6em;
 }
 .logo-title{
     margin: 0;
@@ -52,4 +53,14 @@ body{
     font-weight: bold;
     outline: 1px solid black;
     letter-spacing: 1px;
+}
+.hero{
+    width: 100%;
+    height: 70rem;
+}
+.hero-img{
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    object-position: bottom;
 }
