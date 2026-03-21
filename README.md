@@ -8,6 +8,8 @@ Projeto desenvolvido para a matéria de DESENVOLVIMENTOS DE DESENVOLVIMENTO WEB
 
 ![Wireframe](./wireframe/WIREFRAME-BASE.jpeg)
 
+---
+
 # PREVIEW HOME PAGE
 
 ![Home Page 1](./project%20prints/PREVIEW-WEBSITE-HOMEPAGE-PART1.png)
