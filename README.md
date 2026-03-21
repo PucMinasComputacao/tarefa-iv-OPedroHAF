@@ -1,1 +1,14 @@
-[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-22041afd0340ce965d47ae6ef1cefeee28c7c493a6346c4f15d667ab976d596c.svg)](https://classroom.github.com/a/eGUGvS2g)
+# UAITour - Website destino a tour em Belo Horizonte
+
+Projeto desenvolvido para a matéria de DESENVOLVIMENTOS DE DESENVOLVIMENTO WEB
+
+---
+
+# WIREFRAME BASE
+
+![Wireframe](./wireframe/WIREFRAME-BASE.jpeg)
+
+# PREVIEW HOME PAGE
+
+![Home Page 1](./project%20prints/PREVIEW-WEBSITE-HOMEPAGE-PART1.png)
+![Home Page 2](./project%20prints/PREVIEW-WEBSITE-HOMEPAGE-PART2.png)
